@@ -1,0 +1,28 @@
+{
+  "baseline_hash": "958eff8ca60be349c40df9eca067ba3602964061c237d69115c4df00aea7dabd",
+  "byte_identity_restored": true,
+  "contained_rows": 9,
+  "corrupted_hash": "83b597448cfa42bb8393f44be9bf91ca63f78f3763db53d17636ce877db7db05",
+  "corruption_injected": 9,
+  "findings_by_class": {
+    "impossible_score": 12,
+    "restatement_mismatch": 21,
+    "winner_flip": 18
+  },
+  "findings_total": 51,
+  "integrity_check": "ok",
+  "post_repair_findings": 0,
+  "provenance": "SYNTHETIC",
+  "recurrence_gate_rejected": 1,
+  "repair_applied_rows": 21,
+  "repair_plan_rows": 21,
+  "restored_hash": "958eff8ca60be349c40df9eca067ba3602964061c237d69115c4df00aea7dabd",
+  "root_cause": {
+    "detection": "disjoint-source audit + impossible-score/winner-consistency detectors",
+    "historical_vs_synthetic": "synthetic demonstration; the historical incident affected 35 of 311 rows with 5 winner flips and one impossible 85-85 tie (aggregate, owner-cleared)",
+    "mechanism": "in-progress values stored as finals via an idempotent write that froze the first-seen (in-progress) row and never updated it to final \u2014 the historical 0-0 freeze class",
+    "recurrence_prevention": "final-only ingestion gate rejects in-progress over final",
+    "repair": "exact-row plan from the disjoint authority; byte-identity verified",
+    "verification": "population hash restored to baseline; integrity_check ok; post-repair findings zero"
+  }
+}

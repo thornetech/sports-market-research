@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" role="img" aria-label="Leakage demo: naive vs point-in-time (synthetic)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect width="720" height="380" fill="#ffffff"/>
+<text x="360.0" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">Leakage demo: naive vs point-in-time (synthetic)</text>
+<line x1="180.0" y1="50" x2="180.0" y2="340.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="180.0" y="356.0" text-anchor="middle" font-size="10" fill="#475569">0.000</text>
+<line x1="300.0" y1="50" x2="300.0" y2="340.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="300.0" y="356.0" text-anchor="middle" font-size="10" fill="#475569">0.170</text>
+<line x1="420.0" y1="50" x2="420.0" y2="340.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="420.0" y="356.0" text-anchor="middle" font-size="10" fill="#475569">0.340</text>
+<line x1="540.0" y1="50" x2="540.0" y2="340.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="540.0" y="356.0" text-anchor="middle" font-size="10" fill="#475569">0.510</text>
+<line x1="660.0" y1="50" x2="660.0" y2="340.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="660.0" y="356.0" text-anchor="middle" font-size="10" fill="#475569">0.680</text>
+<text x="172" y="78.2" text-anchor="end" font-size="11" fill="#0f172a">naive accuracy</text>
+<rect x="180" y="57.2" width="432.9" height="33.8" fill="#b91c1c" rx="2"/>
+<text x="618.9" y="78.2" font-size="10" fill="#0f172a">0.613</text>
+<text x="172" y="126.5" text-anchor="end" font-size="11" fill="#0f172a">correct accuracy</text>
+<rect x="180" y="105.6" width="401.3" height="33.8" fill="#2563eb" rx="2"/>
+<text x="587.3" y="126.5" font-size="10" fill="#0f172a">0.568</text>
+<text x="172" y="174.8" text-anchor="end" font-size="11" fill="#0f172a">naive log_loss</text>
+<rect x="180" y="153.9" width="462.9" height="33.8" fill="#b91c1c" rx="2"/>
+<text x="648.9" y="174.8" font-size="10" fill="#0f172a">0.656</text>
+<text x="172" y="223.2" text-anchor="end" font-size="11" fill="#0f172a">correct log_loss</text>
+<rect x="180" y="202.2" width="480.0" height="33.8" fill="#2563eb" rx="2"/>
+<text x="666.0" y="223.2" font-size="10" fill="#0f172a">0.680</text>
+<text x="172" y="271.5" text-anchor="end" font-size="11" fill="#0f172a">naive brier</text>
+<rect x="180" y="250.6" width="163.6" height="33.8" fill="#b91c1c" rx="2"/>
+<text x="349.6" y="271.5" font-size="10" fill="#0f172a">0.232</text>
+<text x="172" y="319.8" text-anchor="end" font-size="11" fill="#0f172a">correct brier</text>
+<rect x="180" y="298.9" width="171.9" height="33.8" fill="#2563eb" rx="2"/>
+<text x="357.9" y="319.8" font-size="10" fill="#0f172a">0.243</text>
+<g><rect x="180" y="362" width="124" height="16" rx="3" fill="#1d4ed8" opacity="0.12"/><text x="188" y="374" font-size="10" fill="#1d4ed8" font-weight="600">SYNTHETIC</text></g>
+</svg>

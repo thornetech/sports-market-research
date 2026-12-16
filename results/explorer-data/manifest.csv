@@ -1,0 +1,12 @@
+csv,rows,provenance_classes,note
+collection.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,
+efficiency.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,
+frozen.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,
+incident.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,
+leakage.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,
+manifest.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,
+overview.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,
+research-figures.csv,see rows,HISTORICAL_AGGREGATE per row,curated dashboard figure register (scripts/build_dashboard_data.py)
+retirement.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,
+screening.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,
+verdict_tally.csv,see rows,SYNTHETIC and/or HISTORICAL_AGGREGATE per row,

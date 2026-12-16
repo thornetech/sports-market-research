@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="520" viewBox="0 0 620 520" role="img" aria-label="Candidate screening: synthetic (this repo) vs historical M19 (separate populations)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect width="620" height="520" fill="#ffffff"/>
+<text x="310.0" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">Candidate screening: synthetic (this repo) vs historical M19 (separate populations)</text>
+<text x="40" y="56" font-size="12" font-weight="600" fill="#2563eb">Synthetic screening — verdict distribution, this repository (pipeline order)</text>
+<rect x="40.0" y="71.0" width="540.0" height="36.0" fill="#2563eb" rx="3" opacity="0.62"/>
+<text x="310.0" y="93.0" text-anchor="middle" font-size="11" fill="#0f172a">Preregistered: 41</text>
+<rect x="303.4" y="121.0" width="13.2" height="36.0" fill="#2563eb" rx="3" opacity="0.75"/>
+<text x="310.0" y="143.0" text-anchor="middle" font-size="11" fill="#0f172a">LEAKAGE_EXCLUDED: 1</text>
+<rect x="53.2" y="171.0" width="513.7" height="36.0" fill="#2563eb" rx="3" opacity="0.80"/>
+<text x="310.0" y="193.0" text-anchor="middle" font-size="11" fill="#0f172a">FAIL_MULTIPLICITY: 39</text>
+<rect x="303.4" y="221.0" width="13.2" height="36.0" fill="#2563eb" rx="3" opacity="0.80"/>
+<text x="310.0" y="243.0" text-anchor="middle" font-size="11" fill="#0f172a">PASS: 1</text>
+<line x1="40" y1="288.0" x2="580" y2="288.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="40" y="320" font-size="12" font-weight="600" fill="#b45309">Historical M19 — private aggregate, separate population (own scale)</text>
+<rect x="40.0" y="336.4" width="540.0" height="43.2" fill="#b45309" rx="3" opacity="0.75"/>
+<text x="310.0" y="362.0" text-anchor="middle" font-size="11" fill="#0f172a">Preregistered: 160</text>
+<rect x="310.0" y="396.4" width="0.0" height="43.2" fill="#b45309" rx="3" opacity="0.80"/>
+<text x="310.0" y="422.0" text-anchor="middle" font-size="11" fill="#0f172a">Survivors: 0</text>
+<g><rect x="40" y="502" width="124" height="16" rx="3" fill="#1d4ed8" opacity="0.12"/><text x="48" y="514" font-size="10" fill="#1d4ed8" font-weight="600">SYNTHETIC</text></g><g><rect x="170" y="502" width="280" height="16" rx="3" fill="#92400e" opacity="0.12"/><text x="178" y="514" font-size="10" fill="#92400e" font-weight="600">HISTORICAL (aggregate)</text></g>
+</svg>

@@ -1,0 +1,173 @@
+{
+  "provenance": "SYNTHETIC",
+  "report": {
+    "credits_remaining": 3.0,
+    "credits_spent": 27.0,
+    "halt_detail": null,
+    "halt_reason": null,
+    "halted": false,
+    "malformed_dropped": 0,
+    "observations_stored": 324,
+    "per_window": [
+      {
+        "attempts": 1,
+        "charged": 3.0,
+        "event_id": "SYN-EV-01-001",
+        "malformed_dropped": 0,
+        "observations": 36,
+        "outcome": "done",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-001"
+      },
+      {
+        "attempts": 1,
+        "charged": 3.0,
+        "event_id": "SYN-EV-01-002",
+        "malformed_dropped": 0,
+        "observations": 36,
+        "outcome": "done",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-002"
+      },
+      {
+        "attempts": 1,
+        "charged": 3.0,
+        "event_id": "SYN-EV-01-003",
+        "malformed_dropped": 0,
+        "observations": 36,
+        "outcome": "done",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-003"
+      },
+      {
+        "attempts": 1,
+        "charged": 3.0,
+        "event_id": "SYN-EV-01-004",
+        "malformed_dropped": 0,
+        "observations": 36,
+        "outcome": "done",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-004"
+      },
+      {
+        "attempts": 1,
+        "charged": 3.0,
+        "event_id": "SYN-EV-01-005",
+        "malformed_dropped": 0,
+        "observations": 36,
+        "outcome": "done",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-005"
+      },
+      {
+        "attempts": 1,
+        "charged": 3.0,
+        "event_id": "SYN-EV-01-006",
+        "malformed_dropped": 0,
+        "observations": 36,
+        "outcome": "done",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-006"
+      },
+      {
+        "attempts": 1,
+        "charged": 3.0,
+        "event_id": "SYN-EV-01-007",
+        "malformed_dropped": 0,
+        "observations": 36,
+        "outcome": "done",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-007"
+      },
+      {
+        "attempts": 1,
+        "charged": 3.0,
+        "event_id": "SYN-EV-01-008",
+        "malformed_dropped": 0,
+        "observations": 36,
+        "outcome": "done",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-008"
+      },
+      {
+        "attempts": 1,
+        "charged": 3.0,
+        "event_id": "SYN-EV-01-009",
+        "malformed_dropped": 0,
+        "observations": 36,
+        "outcome": "done",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-009"
+      },
+      {
+        "attempts": 0,
+        "charged": 0.0,
+        "event_id": "SYN-EV-01-010",
+        "malformed_dropped": 0,
+        "observations": 0,
+        "outcome": "unavailable",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-010"
+      },
+      {
+        "attempts": 0,
+        "charged": 0.0,
+        "event_id": "SYN-EV-01-011",
+        "malformed_dropped": 0,
+        "observations": 0,
+        "outcome": "unavailable",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-011"
+      },
+      {
+        "attempts": 0,
+        "charged": 0.0,
+        "event_id": "SYN-EV-01-012",
+        "malformed_dropped": 0,
+        "observations": 0,
+        "outcome": "unavailable",
+        "retries": 0,
+        "window_id": "W-SYN-EV-01-012"
+      }
+    ],
+    "reconciles": true,
+    "windows_capped": 0,
+    "windows_done": 9,
+    "windows_expired": 0,
+    "windows_halted": 0,
+    "windows_missed": 0,
+    "windows_outage": 0,
+    "windows_planned": 12,
+    "windows_unavailable": 3
+  },
+  "status": {
+    "expiry": {
+      "activated_at_utc": "2026-01-01T00:00:00+00:00",
+      "days_remaining": 29.9999,
+      "duration_effective_days": "30.0",
+      "duration_requested_days": "30.0",
+      "expires_at_utc": "2026-01-31T00:00:00+00:00",
+      "hard_cap_days": 30,
+      "status": "active"
+    },
+    "ledger": {
+      "ceiling_credits": 30.0,
+      "charge_count": 9,
+      "charges_by_kind": {
+        "request": 27.0
+      },
+      "halt_reason": null,
+      "halted": false,
+      "remaining": 3.0,
+      "reserve_credits": 3.0,
+      "spent": 27.0,
+      "usable_remaining": 0.0
+    },
+    "provider_requests": 9,
+    "provider_usage": 27.0,
+    "windows": {
+      "done": 9,
+      "unavailable": 3
+    }
+  }
+}

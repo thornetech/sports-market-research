@@ -1,0 +1,15 @@
+window_id,outcome,attempts,charged,observations,provenance
+W-SYN-EV-01-001,done,1,3.0,36,SYNTHETIC
+W-SYN-EV-01-002,done,1,3.0,36,SYNTHETIC
+W-SYN-EV-01-003,done,1,3.0,36,SYNTHETIC
+W-SYN-EV-01-004,done,1,3.0,36,SYNTHETIC
+W-SYN-EV-01-005,done,1,3.0,36,SYNTHETIC
+W-SYN-EV-01-006,done,1,3.0,36,SYNTHETIC
+W-SYN-EV-01-007,done,1,3.0,36,SYNTHETIC
+W-SYN-EV-01-008,done,1,3.0,36,SYNTHETIC
+W-SYN-EV-01-009,done,1,3.0,36,SYNTHETIC
+W-SYN-EV-01-010,unavailable,0,0.0,0,SYNTHETIC
+W-SYN-EV-01-011,unavailable,0,0.0,0,SYNTHETIC
+W-SYN-EV-01-012,unavailable,0,0.0,0,SYNTHETIC
+__budget__,remaining=3.0,,,,SYNTHETIC
+__budget__,spent=27.0,,,,SYNTHETIC

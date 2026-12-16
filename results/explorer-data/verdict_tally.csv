@@ -1,0 +1,10 @@
+study,verdict,count,provenance
+historical_92cell,CREDIBLE+,0,HISTORICAL_AGGREGATE
+historical_92cell,CREDIBLE-,3,HISTORICAL_AGGREGATE
+historical_92cell,INCONCLUSIVE,1,HISTORICAL_AGGREGATE
+historical_92cell,NO_BETS,32,HISTORICAL_AGGREGATE
+historical_92cell,WEAK+,22,HISTORICAL_AGGREGATE
+historical_92cell,WEAK-,34,HISTORICAL_AGGREGATE
+synthetic_efficiency,CREDIBLE-,5,SYNTHETIC
+synthetic_efficiency,WEAK+,12,SYNTHETIC
+synthetic_efficiency,WEAK-,7,SYNTHETIC

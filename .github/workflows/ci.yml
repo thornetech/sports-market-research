@@ -1,0 +1,58 @@
+# CPU-only CI. No secrets, no deploy actions, no external API credentials,
+# no private-infrastructure access. Tests are network-free by construction
+# (mocked/injected transports). Action SHAs are pinned to release-tag commits
+# verified against authoritative upstream (github.com) on 2026-12-16. Full
+# commit SHAs appear in the uses: lines below; short refs for readability:
+#   actions/checkout     v6.1.0 -> d23441a
+#   actions/setup-python v6.3.0 -> ece7cb0
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13", "3.14"]
+    steps:
+      - name: Checkout (pinned v6.1.0)
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+
+      - name: Set up Python ${{ matrix.python-version }} (pinned v6.3.0)
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dev dependencies (pytest only)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-dev.txt
+
+      - name: Quality gate (tests + determinism + fidelity + audits)
+        run: PYTHON=python ./scripts/check
+
+      - name: Artifact reproducibility (full chain must not drift)
+        run: |
+          PYTHON=python ./scripts/demo.sh
+          python scripts/build_explorer_data.py
+          python charts/generate.py
+          python explorer/generate_explorer.py
+          if [ -n "$(git status --porcelain -- results/ charts/ explorer/)" ]; then
+            echo "::error::regenerated artifacts drifted from committed reference"
+            git status --porcelain -- results/ charts/ explorer/
+            exit 1
+          fi

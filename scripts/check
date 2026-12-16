@@ -1,0 +1,66 @@
+#!/usr/bin/env bash
+# ONE-COMMAND QUALITY GATE (directive §12; SPORTS-01 10 §6).
+#
+# Runs, in order, failing fast-but-reporting-all:
+#   1. pytest suite (offline, mocked transports, zero network)
+#   2. chart regeneration fidelity  (charts/generate.py --check)
+#   3. explorer regeneration fidelity (explorer/generate_explorer.py --check)
+#   4. dashboard-data fidelity      (scripts/build_dashboard_data.py --check)
+#   5. dashboard regeneration fidelity (dashboard/generate.py --check)
+#   6. disclosure / privacy audit    (scripts/disclosure_audit.py)
+#   7. synthetic-labeling audit      (scripts/labeling_audit.py)
+#   8. documentation link check      (scripts/link_check.py)
+#
+# Determinism: PYTHONHASHSEED=0 is pinned so byte-compare gates are stable
+# across processes (CPython string-hash randomization otherwise varies dict
+#/set iteration order — SPORTS-01 RevDataEng F3).
+#
+# Exits non-zero on ANY finding. CI runs this same script.
+
+set -u
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$REPO_ROOT"
+
+export PYTHONHASHSEED=0
+export PYTHONPATH="$REPO_ROOT/src${PYTHONPATH:+:$PYTHONPATH}"
+
+PY="${PYTHON:-python3}"
+FAILURES=0
+STEP=0
+
+run_step() {
+  local name="$1"; shift
+  STEP=$((STEP + 1))
+  printf '\n=== [%d] %s ===\n' "$STEP" "$name"
+  if "$@"; then
+    printf 'PASS: %s\n' "$name"
+  else
+    printf 'FAIL: %s\n' "$name" >&2
+    FAILURES=$((FAILURES + 1))
+  fi
+}
+
+# Locate a pytest runner: prefer the repo venv if present, else system pytest.
+if [ -x "$REPO_ROOT/.venv/bin/python" ]; then
+  PYTEST="$REPO_ROOT/.venv/bin/python -m pytest"
+else
+  PYTEST="$PY -m pytest"
+fi
+
+run_step "pytest suite (offline)" $PYTEST tests/ -q
+run_step "chart regeneration fidelity" "$PY" charts/generate.py --check
+run_step "explorer regeneration fidelity" "$PY" explorer/generate_explorer.py --check
+run_step "dashboard-data fidelity" "$PY" scripts/build_dashboard_data.py --check
+run_step "dashboard regeneration fidelity" "$PY" dashboard/generate.py --check
+run_step "disclosure / privacy audit" "$PY" scripts/disclosure_audit.py
+run_step "synthetic-labeling audit" "$PY" scripts/labeling_audit.py
+run_step "documentation link check" "$PY" scripts/link_check.py
+
+printf '\n========================================\n'
+if [ "$FAILURES" -eq 0 ]; then
+  printf 'QUALITY GATE: PASS (%d steps, 0 failures)\n' "$STEP"
+  exit 0
+else
+  printf 'QUALITY GATE: FAIL (%d of %d steps failed)\n' "$FAILURES" "$STEP" >&2
+  exit 1
+fi

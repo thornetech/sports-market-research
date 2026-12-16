@@ -1,0 +1,9 @@
+item,value,severity,provenance
+__byte_identity_restored__,1,info,SYNTHETIC
+__repair__,21,info,SYNTHETIC
+historical_rows_corrupted,35,info,HISTORICAL_AGGREGATE
+historical_rows_in_window,311,info,HISTORICAL_AGGREGATE
+historical_winner_flips,5,info,HISTORICAL_AGGREGATE
+impossible_score,12,critical,SYNTHETIC
+restatement_mismatch,21,critical,SYNTHETIC
+winner_flip,18,critical,SYNTHETIC

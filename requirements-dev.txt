@@ -1,0 +1,2 @@
+# Development dependencies only. Runtime is Python >= 3.12 standard library.
+pytest==9.2.0

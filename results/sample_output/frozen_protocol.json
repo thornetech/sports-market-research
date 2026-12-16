@@ -1,0 +1,63 @@
+{
+  "freeze_verified_after_run": true,
+  "freeze_verified_before_run": true,
+  "hypotheses": [
+    {
+      "ci_hi": 0.318993,
+      "ci_lo": -0.172951,
+      "effect": 0.079792,
+      "id": "H1",
+      "n": 48,
+      "season": "season-01",
+      "verdict": "NO_CREDIBLE_EDGE"
+    },
+    {
+      "ci_hi": 0.327396,
+      "ci_lo": -0.215764,
+      "effect": 0.065868,
+      "id": "H2",
+      "n": 48,
+      "season": "season-02",
+      "verdict": "NO_CREDIBLE_EDGE"
+    },
+    {
+      "ci_hi": 0.535383,
+      "ci_lo": 0.062546,
+      "effect": 0.313894,
+      "id": "H3",
+      "n": 47,
+      "season": "season-03",
+      "verdict": "CREDIBLE+"
+    },
+    {
+      "ci_hi": 0.046064,
+      "ci_lo": -0.509645,
+      "effect": -0.246915,
+      "id": "H4",
+      "n": 47,
+      "season": "season-04",
+      "verdict": "NO_CREDIBLE_EDGE"
+    }
+  ],
+  "multiplicity_accounting": {
+    "alpha_ci_level_two_sided": 0.05,
+    "alpha_fp_accounting_one_sided": 0.025,
+    "expected_false_positives_under_global_null": 0.1,
+    "formal_control": "none (CI-based verdicts; no p-values)",
+    "method": "expected_false_positive_accounting",
+    "n_hypotheses": 4,
+    "note": "Under a global null, the pre-set directional bars still admit false positives; a credible verdict is the one-sided 2.5% tail of the two-sided 95% CI, so FP accounting uses 0.025/test (E[FP]=0.1, P(>=1)=0.096 for 4 tests). Reported, not hidden.",
+    "prob_at_least_one_fp_under_global_null": 0.0963
+  },
+  "notes": [
+    "Protocol SHA-256 frozen before evaluation and re-verified after; the tamper negative-control detects post-hoc modification. On this true-null dataset (planted edge off), 1 of 4 hypotheses cleared the pre-set bars \u2014 a false positive of the procedure, exactly as the expected-FP accounting predicts (E[FP]=0.1, P(>=1 FP)=0.0963). A bar that fires on a true null is not proof of an edge; 'zero credible positives' would not be proof of efficiency either."
+  ],
+  "protocol_id": "SMR-FROZEN-DEMO-001",
+  "protocol_sha256": "35f10f719cfd7cdf70d06f6a3e851392992a52b95dd4060d29b3e9f6ce5a86c2",
+  "provenance": "SYNTHETIC",
+  "tamper_negative_control_detected": false,
+  "verdict_tally": {
+    "CREDIBLE+": 1,
+    "NO_CREDIBLE_EDGE": 3
+  }
+}

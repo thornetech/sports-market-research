@@ -1,0 +1,120 @@
+# GitHub Pages deployment for the public research dashboard + explorer
+# (SPORTS-06; two-file allowlisted artifact. Pattern reference: the
+# local-ai-infrastructure Pages deployment, read-only).
+#
+# Action pin verification (2026-12-16, verified against the upstream
+# repository API; full commit SHAs appear only in the uses: lines below.
+# Short refs here — matching the ci.yml convention — because the
+# disclosure audit's long-hex pattern allowlists uses:-context pins and
+# hash contexts only, never bare comment hex). Re-verify whenever a
+# major version changes:
+#   actions/checkout              v6.1.0  -> d23441a
+#   actions/setup-python          v6.3.0  -> ece7cb0
+#   actions/upload-pages-artifact v5.0.0  -> fc324d3
+#   actions/deploy-pages          v5.0.1  -> 368f825
+#
+# Design constraints (SPORTS-06 owner-authorized preparation; NO
+# deployment happens until the owner explicitly enables Pages and
+# authorizes it):
+#   - SPORTS-06.1 deployment control: manual workflow_dispatch ONLY
+#     (no push trigger — deployment authorization is separate from
+#     publication authorization); both jobs additionally restricted to
+#     refs/heads/main by an explicit job-level condition.
+#   - Least privilege: top-level contents: read; the deploy job adds only
+#     pages: write + id-token: write (standard GitHub Pages OIDC
+#     environment; no personal access tokens, no new credentials).
+#   - Validation-gated: the deploy job needs the validate job, which runs
+#     the COMPLETE quality gate (./scripts/check: full test suite, four
+#     regeneration-fidelity steps, disclosure + labeling audits, link
+#     check). Deployment is impossible on a failing tree.
+#   - Race prevention: one concurrency group per ref, cancel-in-progress:
+#     false (a running deployment is never cancelled mid-flight).
+#   - Allowlisted artifact: EXACTLY TWO files are copied into _site —
+#     the generated dashboard at the site root and the generated explorer
+#     under /explorer/. The exact artifact set is inspected BEFORE
+#     publishing (file count == 2; byte-compare of each file against its
+#     committed generated source). The rest of the repository — source,
+#     fixtures, docs, tests, build tooling — is never published. The
+#     generated HTML is self-contained (inline CSS/JS/SVG, embedded
+#     datasets, no external runtime dependencies, no tracking), so two
+#     files are the complete site. Doc links in the generated HTML are
+#     absolute GitHub blob URLs (Pages-safe; see the SPORTS-06 public
+#     presentation policy in dashboard/generate.py).
+#   - The existing CI workflow (.github/workflows/ci.yml) is untouched.
+
+name: Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout (pinned v6.1.0)
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+
+      - name: Set up Python (pinned v6.3.0)
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.12"
+
+      - name: Install dev dependencies (pytest only)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-dev.txt
+
+      - name: Quality gate (tests + determinism + fidelity + audits)
+        run: PYTHON=python ./scripts/check
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout (pinned v6.1.0)
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+
+      - name: Assemble allowlisted artifact and inspect it
+        # Allowlist: EXACTLY TWO files — the generated dashboard (site
+        # root) and the generated explorer (/explorer/). Inspection runs
+        # BEFORE upload: file count == 2; each file byte-identical to its
+        # committed generated source.
+        run: |
+          mkdir -p _site/explorer
+          cp dashboard/index.html _site/index.html
+          cp explorer/index.html _site/explorer/index.html
+          find _site -type f | sort
+          test "$(find _site -type f | wc -l)" -eq 2
+          sha256sum _site/index.html dashboard/index.html
+          sha256sum _site/explorer/index.html explorer/index.html
+          cmp _site/index.html dashboard/index.html
+          cmp _site/explorer/index.html explorer/index.html
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

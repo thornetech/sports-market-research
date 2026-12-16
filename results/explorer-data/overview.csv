@@ -1,0 +1,11 @@
+domain,metric,value,unit,provenance
+NBA research archive,games,19301,games,HISTORICAL_AGGREGATE
+NBA research archive,seasons,17,seasons,HISTORICAL_AGGREGATE
+NFL research findings,experiments,0,experiments,HISTORICAL_AGGREGATE
+NFL schedule records,schedule_rows,7548,schedule rows,HISTORICAL_AGGREGATE
+Paid price archive,provider_rows,572638,provider rows,HISTORICAL_AGGREGATE
+synthetic_dataset,events,480,events,SYNTHETIC
+synthetic_dataset,events_rows,480,rows,SYNTHETIC
+synthetic_dataset,observations_rows,18481,rows,SYNTHETIC
+synthetic_dataset,outcomes_rows,468,rows,SYNTHETIC
+synthetic_dataset,schedules_rows,487,rows,SYNTHETIC

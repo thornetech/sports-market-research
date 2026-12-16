@@ -1,0 +1,13 @@
+analysis,metric,value,provenance
+correct,accuracy,0.568376,SYNTHETIC
+correct,brier,0.243436,SYNTHETIC
+correct,log_loss,0.679917,SYNTHETIC
+correct,n,468,SYNTHETIC
+leakage_subset_correct,accuracy,0.475,SYNTHETIC
+leakage_subset_correct,log_loss,0.69539,SYNTHETIC
+leakage_subset_naive,accuracy,1.0,SYNTHETIC
+leakage_subset_naive,log_loss,0.411776,SYNTHETIC
+naive,accuracy,0.613248,SYNTHETIC
+naive,brier,0.231752,SYNTHETIC
+naive,log_loss,0.655677,SYNTHETIC
+naive,n,468,SYNTHETIC

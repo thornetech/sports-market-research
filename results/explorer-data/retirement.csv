@@ -1,0 +1,14 @@
+study,metric,value,unit,provenance
+M18_feasibility_gating,decision,NOT_JUSTIFIED,verdict,HISTORICAL_AGGREGATE
+PP1_placebo_feasibility,decision,FAIL_no_acquisition,verdict,HISTORICAL_AGGREGATE
+PP1_placebo_feasibility,decision_floor,0.3,pts,HISTORICAL_AGGREGATE
+PP1_placebo_feasibility,evaluation_seasons,7,seasons,HISTORICAL_AGGREGATE
+PP1_placebo_feasibility,exposed_observations,93105,observations,HISTORICAL_AGGREGATE
+PP1_placebo_feasibility,placebo_effect,0.137,pts,HISTORICAL_AGGREGATE
+PP1_placebo_feasibility,primary_effect,0.102,pts,HISTORICAL_AGGREGATE
+crossbook_retirement,arb_instances_T0,1299,instances,HISTORICAL_AGGREGATE
+crossbook_retirement,arb_instances_T3f,108,instances,HISTORICAL_AGGREGATE
+crossbook_retirement,decision,RETIRE,verdict,HISTORICAL_AGGREGATE
+crossbook_retirement,events_T0,924,events,HISTORICAL_AGGREGATE
+crossbook_retirement,events_T3f,84,events,HISTORICAL_AGGREGATE
+crossbook_retirement,median_edge,1.0,pct,HISTORICAL_AGGREGATE

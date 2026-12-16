@@ -1,0 +1,51 @@
+{
+  "audit_chain_ok": true,
+  "audit_records": 19916,
+  "notes": [],
+  "provenance": "SYNTHETIC",
+  "quarantined_by_class": {
+    "duplicate_conflict": 6,
+    "odds_range": 3,
+    "schema_missing_field": 3,
+    "timestamp_naive_ambiguous": 3
+  },
+  "reconciliation_ok": true,
+  "tables": {
+    "events": {
+      "conflicts_quarantined": 0,
+      "gated_rejections": 0,
+      "inserted": 480,
+      "invalid_quarantined": 0,
+      "reconciles": true,
+      "rows_seen": 480,
+      "unchanged_duplicates": 0
+    },
+    "observations": {
+      "conflicts_quarantined": 6,
+      "gated_rejections": 0,
+      "inserted": 18481,
+      "invalid_quarantined": 0,
+      "reconciles": true,
+      "rows_seen": 18497,
+      "unchanged_duplicates": 10
+    },
+    "outcomes": {
+      "conflicts_quarantined": 0,
+      "gated_rejections": 0,
+      "inserted": 468,
+      "invalid_quarantined": 0,
+      "reconciles": true,
+      "rows_seen": 468,
+      "unchanged_duplicates": 0
+    },
+    "schedules": {
+      "conflicts_quarantined": 0,
+      "gated_rejections": 0,
+      "inserted": 487,
+      "invalid_quarantined": 0,
+      "reconciles": true,
+      "rows_seen": 487,
+      "unchanged_duplicates": 0
+    }
+  }
+}

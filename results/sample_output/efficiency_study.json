@@ -1,0 +1,227 @@
+{
+  "cells": [
+    {
+      "cell": "book-alpha|season-01",
+      "ci_hi": 0.128974,
+      "ci_lo": -0.204786,
+      "effect": -0.032735,
+      "n": 117,
+      "verdict": "WEAK-"
+    },
+    {
+      "cell": "book-alpha|season-02",
+      "ci_hi": 0.197414,
+      "ci_lo": -0.149569,
+      "effect": 0.027586,
+      "n": 116,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-alpha|season-03",
+      "ci_hi": 0.260268,
+      "ci_lo": -0.063839,
+      "effect": 0.099554,
+      "n": 112,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-alpha|season-04",
+      "ci_hi": -0.011186,
+      "ci_lo": -0.335847,
+      "effect": -0.176949,
+      "n": 118,
+      "verdict": "CREDIBLE-"
+    },
+    {
+      "cell": "book-bravo|season-01",
+      "ci_hi": 0.138739,
+      "ci_lo": -0.19916,
+      "effect": -0.027059,
+      "n": 119,
+      "verdict": "WEAK-"
+    },
+    {
+      "cell": "book-bravo|season-02",
+      "ci_hi": 0.208034,
+      "ci_lo": -0.135641,
+      "effect": 0.035128,
+      "n": 117,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-bravo|season-03",
+      "ci_hi": 0.260877,
+      "ci_lo": -0.061842,
+      "effect": 0.101053,
+      "n": 114,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-bravo|season-04",
+      "ci_hi": -0.007966,
+      "ci_lo": -0.336441,
+      "effect": -0.174322,
+      "n": 118,
+      "verdict": "CREDIBLE-"
+    },
+    {
+      "cell": "book-charlie|season-01",
+      "ci_hi": 0.128067,
+      "ci_lo": -0.207143,
+      "effect": -0.033782,
+      "n": 119,
+      "verdict": "WEAK-"
+    },
+    {
+      "cell": "book-charlie|season-02",
+      "ci_hi": 0.21812,
+      "ci_lo": -0.128974,
+      "effect": 0.042821,
+      "n": 117,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-charlie|season-03",
+      "ci_hi": 0.258596,
+      "ci_lo": -0.066491,
+      "effect": 0.099737,
+      "n": 114,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-charlie|season-04",
+      "ci_hi": -0.005085,
+      "ci_lo": -0.334322,
+      "effect": -0.173475,
+      "n": 118,
+      "verdict": "CREDIBLE-"
+    },
+    {
+      "cell": "book-delta|season-01",
+      "ci_hi": 0.133277,
+      "ci_lo": -0.204454,
+      "effect": -0.031933,
+      "n": 119,
+      "verdict": "WEAK-"
+    },
+    {
+      "cell": "book-delta|season-02",
+      "ci_hi": 0.208803,
+      "ci_lo": -0.131795,
+      "effect": 0.037607,
+      "n": 117,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-delta|season-03",
+      "ci_hi": 0.257807,
+      "ci_lo": -0.068246,
+      "effect": 0.097105,
+      "n": 114,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-delta|season-04",
+      "ci_hi": -0.003814,
+      "ci_lo": -0.334576,
+      "effect": -0.170678,
+      "n": 118,
+      "verdict": "CREDIBLE-"
+    },
+    {
+      "cell": "book-echo|season-01",
+      "ci_hi": 0.132185,
+      "ci_lo": -0.20479,
+      "effect": -0.032857,
+      "n": 119,
+      "verdict": "WEAK-"
+    },
+    {
+      "cell": "book-echo|season-02",
+      "ci_hi": 0.210684,
+      "ci_lo": -0.132479,
+      "effect": 0.037863,
+      "n": 117,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-echo|season-03",
+      "ci_hi": 0.262105,
+      "ci_lo": -0.06807,
+      "effect": 0.101842,
+      "n": 114,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-echo|season-04",
+      "ci_hi": 8.5e-05,
+      "ci_lo": -0.329831,
+      "effect": -0.167288,
+      "n": 118,
+      "verdict": "WEAK-"
+    },
+    {
+      "cell": "book-foxtrot|season-01",
+      "ci_hi": 0.132605,
+      "ci_lo": -0.20437,
+      "effect": -0.032857,
+      "n": 119,
+      "verdict": "WEAK-"
+    },
+    {
+      "cell": "book-foxtrot|season-02",
+      "ci_hi": 0.224188,
+      "ci_lo": -0.124701,
+      "effect": 0.050171,
+      "n": 117,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-foxtrot|season-03",
+      "ci_hi": 0.261316,
+      "ci_lo": -0.065789,
+      "effect": 0.098684,
+      "n": 114,
+      "verdict": "WEAK+"
+    },
+    {
+      "cell": "book-foxtrot|season-04",
+      "ci_hi": -0.005085,
+      "ci_lo": -0.33339,
+      "effect": -0.170763,
+      "n": 118,
+      "verdict": "CREDIBLE-"
+    }
+  ],
+  "n_cells": 24,
+  "notes": [
+    "Zero credible-positive cells is NOT proof of market efficiency: per-cell power is bounded (min_n) and the close proxy is not a true closing line. See docs/methodology.md."
+  ],
+  "provenance": "SYNTHETIC",
+  "sensitivity_control": {
+    "note": "see run_sensitivity_control() for the baseline-vs-planted comparison",
+    "planted_book": "book-delta",
+    "planted_edge_enabled": false
+  },
+  "sensitivity_control_comparison": {
+    "detects_planted_signal": true,
+    "largest_shift_book": "book-delta",
+    "note": "planted book must show the largest baseline->planted effect shift",
+    "per_book_mean_abs_effect_shift": {
+      "book-alpha": 0.0,
+      "book-bravo": 0.0,
+      "book-charlie": 0.0,
+      "book-delta": 0.067835,
+      "book-echo": 0.0,
+      "book-foxtrot": 0.0
+    },
+    "planted_book": "book-delta",
+    "planted_shift": 0.067835,
+    "runner_up_shift": 0.0
+  },
+  "tally": {
+    "CREDIBLE-": 5,
+    "WEAK+": 12,
+    "WEAK-": 7
+  }
+}

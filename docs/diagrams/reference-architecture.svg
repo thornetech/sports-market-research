@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="560" viewBox="0 0 820 560" role="img" aria-label="Reference architecture layer map" font-family="system-ui, sans-serif">
+  <rect width="820" height="560" fill="#ffffff"/>
+  <text x="410" y="30" text-anchor="middle" font-size="18" font-weight="600" fill="#0f172a">Reference architecture — layer map</text>
+  <text x="410" y="50" text-anchor="middle" font-size="11" fill="#475569">stdlib-only · offline · deterministic · no services</text>
+  <!-- presentation -->
+  <rect x="40" y="70" width="740" height="70" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="60" y="95" font-size="13" font-weight="600" fill="#1e3a8a">presentation</text>
+  <text x="60" y="115" font-size="11" fill="#334155">charts/generate.py · explorer/generate_explorer.py</text>
+  <text x="60" y="131" font-size="10" fill="#64748b">deterministic SVG/HTML from results/explorer-data (committed canonical CSVs)</text>
+  <!-- pipelines -->
+  <rect x="40" y="150" width="740" height="70" rx="8" fill="#f0fdf4" stroke="#15803d"/>
+  <text x="60" y="175" font-size="13" font-weight="600" fill="#14532d">pipelines</text>
+  <text x="60" y="195" font-size="11" fill="#334155">ingest · collect_demo · replay · incident_demo · research/{efficiency,screening,frozen}</text>
+  <text x="60" y="211" font-size="10" fill="#64748b">orchestration; stdlib-only; consume the core package</text>
+  <!-- core -->
+  <rect x="40" y="230" width="740" height="200" rx="8" fill="#fefce8" stroke="#d97706"/>
+  <text x="60" y="255" font-size="13" font-weight="600" fill="#78350f">core package — src/smresearch/</text>
+  <g font-size="11" fill="#334155">
+    <rect x="60" y="268" width="160" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="70" y="289">clock (point-in-time)</text>
+    <rect x="232" y="268" width="160" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="242" y="289">normalize (validate)</text>
+    <rect x="404" y="268" width="160" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="414" y="289">identity (reconcile)</text>
+    <rect x="576" y="268" width="160" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="586" y="289">storage (SQLite)</text>
+    <rect x="60" y="312" width="160" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="70" y="333">ledger (credits)</text>
+    <rect x="232" y="312" width="160" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="242" y="333">expiry (fail-closed)</text>
+    <rect x="404" y="312" width="160" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="414" y="333">adapters/ (mock)</text>
+    <rect x="576" y="312" width="160" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="586" y="333">integrity (audit)</text>
+    <rect x="60" y="356" width="332" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="70" y="377">metrics (statistics, known-answer tested)</text>
+    <rect x="404" y="356" width="332" height="34" rx="4" fill="#fff" stroke="#d97706"/><text x="414" y="377">errors + cli/__main__ (python -m smresearch)</text>
+  </g>
+  <text x="60" y="414" font-size="10" fill="#64748b">single owner per concern; storage is the only module that touches SQLite</text>
+  <!-- fixtures -->
+  <rect x="40" y="440" width="740" height="70" rx="8" fill="#faf5ff" stroke="#7c3aed"/>
+  <text x="60" y="465" font-size="13" font-weight="600" fill="#4c1d95">fixtures</text>
+  <text x="60" y="485" font-size="11" fill="#334155">generator.py · seeds.json · artifacts.py</text>
+  <text x="60" y="501" font-size="10" fill="#64748b">deterministic seeded synthetic data + 13-class defect catalog (all labeled synthetic)</text>
+  <!-- arrows -->
+  <g stroke="#475569" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+    <path d="M410 140 L410 150"/>
+    <path d="M410 220 L410 230"/>
+    <path d="M410 430 L410 440"/>
+  </g>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#475569"/></marker></defs>
+  <text x="410" y="540" text-anchor="middle" font-size="10" fill="#64748b">data flows upward: fixtures → core → pipelines → presentation</text>
+</svg>

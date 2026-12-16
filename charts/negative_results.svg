@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-label="Verdict tallies: synthetic efficiency + historical 92-cell grid (60 covered)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect width="760" height="460" fill="#ffffff"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">Verdict tallies: synthetic efficiency + historical 92-cell grid (60 covered)</text>
+<line x1="180.0" y1="50" x2="180.0" y2="420.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="180.0" y="436.0" text-anchor="middle" font-size="10" fill="#475569">0</text>
+<line x1="310.0" y1="50" x2="310.0" y2="420.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="310.0" y="436.0" text-anchor="middle" font-size="10" fill="#475569">8</text>
+<line x1="440.0" y1="50" x2="440.0" y2="420.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="440.0" y="436.0" text-anchor="middle" font-size="10" fill="#475569">17</text>
+<line x1="570.0" y1="50" x2="570.0" y2="420.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="570.0" y="436.0" text-anchor="middle" font-size="10" fill="#475569">26</text>
+<line x1="700.0" y1="50" x2="700.0" y2="420.0" stroke="#cbd5e1" stroke-width="0.5"/>
+<text x="700.0" y="436.0" text-anchor="middle" font-size="10" fill="#475569">34</text>
+<text x="172" y="74.6" text-anchor="end" font-size="11" fill="#0f172a">historical_92cell CREDIBLE+</text>
+<rect x="180" y="56.2" width="0.0" height="28.8" fill="#15803d" rx="2"/>
+<text x="186.0" y="74.6" font-size="10" fill="#0f172a">0</text>
+<text x="172" y="115.7" text-anchor="end" font-size="11" fill="#0f172a">historical_92cell CREDIBLE-</text>
+<rect x="180" y="97.3" width="45.9" height="28.8" fill="#b91c1c" rx="2"/>
+<text x="231.9" y="115.7" font-size="10" fill="#0f172a">3</text>
+<text x="172" y="156.8" text-anchor="end" font-size="11" fill="#0f172a">historical_92cell INCONCLUSIVE</text>
+<rect x="180" y="138.4" width="15.3" height="28.8" fill="#b45309" rx="2"/>
+<text x="201.3" y="156.8" font-size="10" fill="#0f172a">1</text>
+<text x="172" y="197.9" text-anchor="end" font-size="11" fill="#0f172a">historical_92cell NO_BETS</text>
+<rect x="180" y="179.5" width="489.4" height="28.8" fill="#b45309" rx="2"/>
+<text x="675.4" y="197.9" font-size="10" fill="#0f172a">32</text>
+<text x="172" y="239.0" text-anchor="end" font-size="11" fill="#0f172a">historical_92cell WEAK+</text>
+<rect x="180" y="220.6" width="336.5" height="28.8" fill="#b45309" rx="2"/>
+<text x="522.5" y="239.0" font-size="10" fill="#0f172a">22</text>
+<text x="172" y="280.1" text-anchor="end" font-size="11" fill="#0f172a">historical_92cell WEAK-</text>
+<rect x="180" y="261.7" width="520.0" height="28.8" fill="#b45309" rx="2"/>
+<text x="706.0" y="280.1" font-size="10" fill="#0f172a">34</text>
+<text x="172" y="321.2" text-anchor="end" font-size="11" fill="#0f172a">synthetic_efficiency CREDIBLE-</text>
+<rect x="180" y="302.8" width="76.5" height="28.8" fill="#b91c1c" rx="2"/>
+<text x="262.5" y="321.2" font-size="10" fill="#0f172a">5</text>
+<text x="172" y="362.3" text-anchor="end" font-size="11" fill="#0f172a">synthetic_efficiency WEAK+</text>
+<rect x="180" y="343.9" width="183.5" height="28.8" fill="#2563eb" rx="2"/>
+<text x="369.5" y="362.3" font-size="10" fill="#0f172a">12</text>
+<text x="172" y="403.4" text-anchor="end" font-size="11" fill="#0f172a">synthetic_efficiency WEAK-</text>
+<rect x="180" y="385.1" width="107.1" height="28.8" fill="#2563eb" rx="2"/>
+<text x="293.1" y="403.4" font-size="10" fill="#0f172a">7</text>
+<g><rect x="180" y="442" width="124" height="16" rx="3" fill="#1d4ed8" opacity="0.12"/><text x="188" y="454" font-size="10" fill="#1d4ed8" font-weight="600">SYNTHETIC</text></g><g><rect x="310" y="442" width="280" height="16" rx="3" fill="#92400e" opacity="0.12"/><text x="318" y="454" font-size="10" fill="#92400e" font-weight="600">HISTORICAL (aggregate)</text></g>
+</svg>

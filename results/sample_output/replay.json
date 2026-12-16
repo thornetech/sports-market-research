@@ -1,0 +1,49 @@
+{
+  "correct": {
+    "accuracy": 0.5683760683760684,
+    "brier": 0.24343578388616072,
+    "log_loss": 0.6799174237045957,
+    "n": 468
+  },
+  "leakage_inflation": {
+    "accuracy_naive_minus_correct": 0.044871794871794934,
+    "brier_naive_minus_correct": -0.01168379463638558,
+    "log_loss_naive_minus_correct": -0.02424052958318479
+  },
+  "leakage_subset": {
+    "correct": {
+      "accuracy": 0.475,
+      "brier": 0.2510582190122689,
+      "log_loss": 0.6953899334340661,
+      "n": 40
+    },
+    "leakage_events": 40,
+    "naive": {
+      "accuracy": 1.0,
+      "brier": 0.11435782176655714,
+      "log_loss": 0.41177573731080164,
+      "n": 40
+    },
+    "scored": 40
+  },
+  "naive": {
+    "accuracy": 0.6132478632478633,
+    "brier": 0.23175198924977514,
+    "log_loss": 0.655676894121411,
+    "n": 468
+  },
+  "provenance": "SYNTHETIC",
+  "temporal_checks": {
+    "future_dated_events": 40,
+    "future_dated_leak_count": 0,
+    "outcome_admissible_violations": 0,
+    "restamped_capture_clock_observations": 12,
+    "schedule_revision_events": 7,
+    "schedule_revisions_resolvable": 7,
+    "stale_bucketed_count": 288,
+    "stale_events": 8,
+    "temporal_split_disjoint": true,
+    "temporal_split_test": 236,
+    "temporal_split_train": 237
+  }
+}
